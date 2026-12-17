@@ -15,7 +15,7 @@
 ![Status](https://img.shields.io/badge/Status-Architectural%20Investigation-blue)
 ![Version](https://img.shields.io/badge/Version-3.0.0-green)
 ![Phase](https://img.shields.io/badge/Phase%204-Undetermined%20(interim)-orange)
-[![Website](https://img.shields.io/badge/Website-aetherhuman.netlify.app-brightgreen)](https://aetherhuman.netlify.app)
+[![Website](https://img.shields.io/badge/Website-gitdeeper15.github.io%2Faetherhuman-brightgreen)](https://gitdeeper15.github.io/aetherhuman/)
 
 </div>
 
@@ -495,7 +495,8 @@ Interdisciplinary AI Researcher, Ronin Institute / Rite of Renaissance
 | **GitLab** | [gitlab.com/gitdeeper15/aetherhuman](https://gitlab.com/gitdeeper15/aetherhuman) |
 | **Codeberg** | [codeberg.org/gitdeeper15/aetherhuman](https://codeberg.org/gitdeeper15/aetherhuman) |
 | **Bitbucket** | [bitbucket.org/gitdeeper15/aetherhuman](https://bitbucket.org/gitdeeper15/aetherhuman) |
-| **Website** | [aetherhuman.netlify.app](https://aetherhuman.netlify.app) |
+| **Website (primary)** | [gitdeeper15.github.io/aetherhuman](https://gitdeeper15.github.io/aetherhuman/) |
+| **Website (backup)** | [aetherhuman.netlify.app](https://aetherhuman.netlify.app/) |
 | **Zenodo (v3.0.0, current)** | [10.5281/zenodo.24315874](https://doi.org/10.5281/zenodo.24315874) |
 | **Zenodo (v1.0.0)** | [10.5281/zenodo.24278322](https://doi.org/10.5281/zenodo.24278322) |
 | **Zenodo (all versions)** | [10.5281/zenodo.24278321](https://doi.org/10.5281/zenodo.24278321) |
